@@ -1,0 +1,45 @@
+<section class="detail-page">
+  <a class="back-link" routerLink="/">Voltar para produtos</a>
+
+  @if (loading) {
+    <p class="state-message">Carregando produto...</p>
+  } @else if (error) {
+    <p class="state-message error">{{ error }}</p>
+  } @else if (product) {
+    <article class="product-detail">
+      <div class="image-panel">
+        <img [src]="product.image" [alt]="product.title" />
+      </div>
+
+      <div class="details-panel">
+        <span class="category">{{ categoryLabel(product.category) }}</span>
+        <h1>{{ product.title }}</h1>
+        <p class="description">{{ product.description }}</p>
+
+        <div class="price-row">
+          <strong>{{ product.price | currency: 'BRL' }}</strong>
+          <span>{{ product.rating.rate }} / 5 - {{ product.rating.count }} avaliações</span>
+        </div>
+
+        <div class="info-grid">
+          <div>
+            <small>ID do produto</small>
+            <strong>{{ product.id }}</strong>
+          </div>
+          <div>
+            <small>Categoria</small>
+            <strong>{{ categoryLabel(product.category) }}</strong>
+          </div>
+          <div>
+            <small>Nota</small>
+            <strong>{{ product.rating.rate }}</strong>
+          </div>
+          <div>
+            <small>Avaliações</small>
+            <strong>{{ product.rating.count }}</strong>
+          </div>
+        </div>
+      </div>
+    </article>
+  }
+</section>

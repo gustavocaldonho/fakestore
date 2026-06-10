@@ -1,0 +1,137 @@
+<section class="register-page">
+  <div class="register-copy">
+    <p class="eyebrow">Nova conta</p>
+    <h1>Crie seu cadastro para acessar a loja.</h1>
+    <p>
+      O cadastro é enviado para a Fake Store API. Como a API é de testes, ela
+      simula a criação e retorna os dados do novo usuário.
+    </p>
+  </div>
+
+  <form class="register-form" (ngSubmit)="submit()">
+    <div class="form-heading">
+      <h2>Cadastro</h2>
+      <a routerLink="/login">Já tenho conta</a>
+    </div>
+
+    <div class="form-grid">
+      <label>
+        Nome
+        <input
+          name="firstname"
+          type="text"
+          [(ngModel)]="form.name.firstname"
+          autocomplete="given-name"
+          required
+        />
+      </label>
+
+      <label>
+        Sobrenome
+        <input
+          name="lastname"
+          type="text"
+          [(ngModel)]="form.name.lastname"
+          autocomplete="family-name"
+          required
+        />
+      </label>
+
+      <label>
+        Usuário
+        <input
+          name="username"
+          type="text"
+          [(ngModel)]="form.username"
+          autocomplete="username"
+          required
+        />
+      </label>
+
+      <label>
+        Email
+        <input
+          name="email"
+          type="email"
+          [(ngModel)]="form.email"
+          autocomplete="email"
+          required
+        />
+      </label>
+
+      <label>
+        Senha
+        <input
+          name="password"
+          type="password"
+          [(ngModel)]="form.password"
+          autocomplete="new-password"
+          required
+        />
+      </label>
+
+      <label>
+        Telefone
+        <input
+          name="phone"
+          type="tel"
+          [(ngModel)]="form.phone"
+          autocomplete="tel"
+          required
+        />
+      </label>
+
+      <label>
+        Cidade
+        <input
+          name="city"
+          type="text"
+          [(ngModel)]="form.address.city"
+          autocomplete="address-level2"
+          required
+        />
+      </label>
+
+      <label>
+        Rua
+        <input
+          name="street"
+          type="text"
+          [(ngModel)]="form.address.street"
+          autocomplete="address-line1"
+          required
+        />
+      </label>
+
+      <label>
+        Número
+        <input
+          name="number"
+          type="number"
+          min="1"
+          [(ngModel)]="form.address.number"
+          required
+        />
+      </label>
+
+      <label>
+        CEP
+        <input
+          name="zipcode"
+          type="text"
+          [(ngModel)]="form.address.zipcode"
+          autocomplete="postal-code"
+          required
+        />
+      </label>
+    </div>
+
+    @if (error) {
+      <p class="error-message">{{ error }}</p>
+    }
+
+    <button type="submit" [disabled]="loading">
+      {{ loading ? 'Criando conta...' : 'Criar conta' }}
+    </button>
+  </form>
+</section>

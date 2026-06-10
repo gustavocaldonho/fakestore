@@ -1,0 +1,129 @@
+.register-page {
+  display: grid;
+  gap: 42px;
+  grid-template-columns: minmax(0, 0.82fr) minmax(420px, 1.18fr);
+  padding: clamp(36px, 6vw, 72px) clamp(18px, 5vw, 72px);
+}
+
+.register-copy {
+  padding-top: 18px;
+}
+
+.eyebrow {
+  color: var(--green);
+  font-size: 0.78rem;
+  font-weight: 800;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.register-copy h1 {
+  color: var(--green-dark);
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  line-height: 1.08;
+  margin: 8px 0 18px;
+}
+
+.register-copy p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  max-width: 560px;
+}
+
+.register-form {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
+
+.form-heading {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.form-heading h2 {
+  color: var(--green-dark);
+  margin: 0;
+}
+
+.form-heading a {
+  color: var(--green);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.register-form label {
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  font-weight: 700;
+  gap: 8px;
+}
+
+.register-form input {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  padding: 12px 14px;
+}
+
+.register-form input:focus {
+  border-color: var(--green);
+  outline: 3px solid rgba(18, 140, 74, 0.18);
+}
+
+.register-form button {
+  background: var(--gold);
+  border: 0;
+  border-radius: 8px;
+  color: var(--green-dark);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  margin-top: 20px;
+  padding: 13px 16px;
+  width: 100%;
+}
+
+.register-form button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.error-message {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 8px;
+  color: #9a3412;
+  margin: 18px 0 0;
+  padding: 12px;
+}
+
+@media (max-width: 900px) {
+  .register-page {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .form-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

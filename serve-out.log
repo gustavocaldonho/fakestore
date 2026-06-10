@@ -1,0 +1,124 @@
+
+> fakestore@0.0.0 start
+> ng serve --host 127.0.0.1 --port 4200
+
+> Building...
+√ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          |  69.77 kB | 
+styles.css          | styles        | 316 bytes | 
+
+                    | Initial total |  70.08 kB
+
+Application bundle generation complete. [2.228 seconds] - 2026-06-10T12:52:52.629Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m4200[22m/[39m
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 69.88 kB | 
+
+Application bundle generation complete. [0.688 seconds] - 2026-06-10T12:54:24.576Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 75.44 kB | 
+
+Application bundle generation complete. [0.619 seconds] - 2026-06-10T13:01:26.255Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 78.03 kB | 
+
+Application bundle generation complete. [0.681 seconds] - 2026-06-10T13:08:56.320Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 97.45 kB | 
+
+Application bundle generation complete. [0.385 seconds] - 2026-06-10T13:09:49.731Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 97.70 kB | 
+
+Application bundle generation complete. [0.411 seconds] - 2026-06-10T13:14:54.421Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 99.09 kB | 
+
+Application bundle generation complete. [0.716 seconds] - 2026-06-10T13:18:01.023Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 99.42 kB | 
+
+Application bundle generation complete. [0.890 seconds] - 2026-06-10T13:18:22.700Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 99.50 kB | 
+
+Application bundle generation complete. [0.411 seconds] - 2026-06-10T13:19:06.017Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 99.53 kB | 
+
+Application bundle generation complete. [0.171 seconds] - 2026-06-10T13:20:17.794Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 100.63 kB | 
+styles.css          | styles        | 795 bytes | 
+
+                    | Initial total | 101.42 kB
+
+Application bundle generation complete. [0.305 seconds] - 2026-06-10T13:34:55.070Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 101.38 kB | 
+
+Application bundle generation complete. [0.629 seconds] - 2026-06-10T13:35:33.622Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 101.41 kB | 
+
+Application bundle generation complete. [0.248 seconds] - 2026-06-10T13:35:44.870Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 101.41 kB | 
+
+Application bundle generation complete. [0.416 seconds] - 2026-06-10T13:37:48.765Z
+
+Component update sent to client(s).

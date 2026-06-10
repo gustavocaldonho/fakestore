@@ -1,0 +1,24 @@
+<header class="topbar">
+  <a class="brand" routerLink="/">
+    <span class="brand-mark">FS</span>
+    <span>
+      <strong>FakeStore</strong>
+      <small>vitrine de produtos</small>
+    </span>
+  </a>
+
+  <nav class="nav-links">
+    <a routerLink="/">Produtos</a>
+    @if (isLoggedIn()) {
+      <a routerLink="/minha-conta">Minha conta</a>
+      <button type="button" class="link-button" (click)="logout()">Sair</button>
+    } @else {
+      <a routerLink="/login">Entrar</a>
+      <a routerLink="/cadastro">Criar conta</a>
+    }
+  </nav>
+</header>
+
+<main>
+  <router-outlet />
+</main>

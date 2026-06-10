@@ -1,0 +1,45 @@
+<section class="profile-page">
+  @if (user) {
+    <div class="profile-header">
+      <p class="eyebrow">Minha conta</p>
+      <h1>{{ user.name.firstname }} {{ user.name.lastname }}</h1>
+      <p>Dados cadastrados retornados pela Fake Store API.</p>
+    </div>
+
+    <div class="profile-grid">
+      <article>
+        <small>Usuário</small>
+        <strong>{{ user.username }}</strong>
+      </article>
+      <article>
+        <small>Email</small>
+        <strong>{{ user.email }}</strong>
+      </article>
+      <article>
+        <small>Telefone</small>
+        <strong>{{ user.phone }}</strong>
+      </article>
+      <article>
+        <small>ID</small>
+        <strong>{{ user.id }}</strong>
+      </article>
+      <article class="wide">
+        <small>Endereço</small>
+        <strong>
+          {{ user.address.street }}, {{ user.address.number }} -
+          {{ user.address.city }} - {{ user.address.zipcode }}
+        </strong>
+      </article>
+      <article>
+        <small>Latitude</small>
+        <strong>{{ user.address.geolocation.lat }}</strong>
+      </article>
+      <article>
+        <small>Longitude</small>
+        <strong>{{ user.address.geolocation.long }}</strong>
+      </article>
+    </div>
+
+    <a class="shop-link" routerLink="/">Voltar para a loja</a>
+  }
+</section>

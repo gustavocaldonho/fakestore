@@ -1,0 +1,104 @@
+.login-page {
+  align-items: center;
+  display: grid;
+  gap: 42px;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 420px);
+  padding: clamp(42px, 7vw, 84px) clamp(18px, 5vw, 72px);
+}
+
+.login-copy h1 {
+  color: var(--green-dark);
+  font-size: clamp(2rem, 4vw, 3.8rem);
+  line-height: 1.08;
+  margin: 8px 0 18px;
+  max-width: 720px;
+}
+
+.login-copy p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  max-width: 560px;
+}
+
+.eyebrow {
+  color: var(--green);
+  font-size: 0.78rem;
+  font-weight: 800;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.login-form {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+}
+
+.login-form h2 {
+  color: var(--green-dark);
+  margin: 0 0 22px;
+}
+
+.login-form label {
+  color: var(--ink);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.login-form input {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  margin-bottom: 18px;
+  padding: 12px 14px;
+}
+
+.login-form input:focus {
+  border-color: var(--green);
+  outline: 3px solid rgba(18, 140, 74, 0.18);
+}
+
+.login-form button {
+  background: var(--gold);
+  border: 0;
+  border-radius: 8px;
+  color: var(--green-dark);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  padding: 13px 16px;
+}
+
+.login-form button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.login-form a {
+  color: var(--green);
+  font-weight: 700;
+  margin-top: 16px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.error-message {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 8px;
+  color: #9a3412;
+  line-height: 1.5;
+  margin: 0 0 16px;
+  padding: 12px;
+}
+
+@media (max-width: 820px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+}
